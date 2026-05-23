@@ -1,0 +1,298 @@
+[
+  {
+    "id": "en-js-mc-array-map",
+    "question_type": "multiple_choice",
+    "topic": "JavaScript",
+    "question": "Which array method returns a new array with each item transformed?",
+    "options": ["map", "forEach", "push", "splice"],
+    "correct_answer": "map",
+    "hint": "Look for the method that keeps the original array unchanged.",
+    "explanation": "map returns a new array from the callback result for each item.",
+    "language": "en"
+  },
+  {
+    "id": "en-js-mc-equality",
+    "question_type": "multiple_choice",
+    "topic": "JavaScript",
+    "question": "Which operator checks value and type without coercion?",
+    "options": ["==", "===", "!=", "="],
+    "correct_answer": "===",
+    "hint": "It is the strict equality operator.",
+    "explanation": "=== compares both value and type, so JavaScript does not coerce values first.",
+    "language": "en"
+  },
+  {
+    "id": "en-ts-mc-union",
+    "question_type": "multiple_choice",
+    "topic": "TypeScript",
+    "question": "Which type allows a value to be one of several alternatives?",
+    "options": ["union type", "tuple type", "enum member", "namespace"],
+    "correct_answer": "union type",
+    "hint": "It uses the | symbol between choices.",
+    "explanation": "A union type such as string | number accepts any value matching one of its members.",
+    "language": "en"
+  },
+  {
+    "id": "en-sql-mc-having",
+    "question_type": "multiple_choice",
+    "topic": "SQL",
+    "question": "Which clause filters grouped rows after GROUP BY?",
+    "options": ["WHERE", "HAVING", "ORDER BY", "LIMIT"],
+    "correct_answer": "HAVING",
+    "hint": "WHERE filters before grouping.",
+    "explanation": "HAVING is evaluated after grouping, so it can filter aggregate results.",
+    "language": "en"
+  },
+  {
+    "id": "en-react-mc-key",
+    "question_type": "multiple_choice",
+    "topic": "React",
+    "question": "Why should list items have a stable key prop?",
+    "options": [
+      "To help React match items between renders",
+      "To make CSS selectors shorter",
+      "To force every item to re-render",
+      "To store data in localStorage"
+    ],
+    "correct_answer": "To help React match items between renders",
+    "hint": "It helps reconciliation.",
+    "explanation": "Stable keys let React preserve item identity when a list changes.",
+    "language": "en"
+  },
+  {
+    "id": "en-js-fill-filter",
+    "question_type": "fill_in_blank",
+    "topic": "JavaScript",
+    "question": "Use array._____ to keep only items that pass a condition.",
+    "options": null,
+    "correct_answer": "filter",
+    "hint": "The callback returns true for items you want to keep.",
+    "explanation": "filter creates a new array containing only items whose callback result is truthy.",
+    "language": "en"
+  },
+  {
+    "id": "en-ts-fill-optional",
+    "question_type": "fill_in_blank",
+    "topic": "TypeScript",
+    "question": "Add _____ after a property name to make that property optional.",
+    "options": null,
+    "correct_answer": "?",
+    "hint": "It is a single punctuation mark.",
+    "explanation": "In TypeScript, name?: string marks name as optional.",
+    "language": "en"
+  },
+  {
+    "id": "en-sql-fill-count",
+    "question_type": "fill_in_blank",
+    "topic": "SQL",
+    "question": "Use SELECT _____(*) to count rows in a table.",
+    "options": null,
+    "correct_answer": "COUNT",
+    "hint": "It is an aggregate function.",
+    "explanation": "COUNT(*) returns the number of rows produced by a query.",
+    "language": "en"
+  },
+  {
+    "id": "en-react-fill-state",
+    "question_type": "fill_in_blank",
+    "topic": "React",
+    "question": "The React hook for component state is _____.",
+    "options": null,
+    "correct_answer": "useState",
+    "hint": "It returns a value and a setter.",
+    "explanation": "useState stores local component state and returns [value, setValue].",
+    "language": "en"
+  },
+  {
+    "id": "en-js-case-dedupe",
+    "question_type": "case_study",
+    "topic": "JavaScript",
+    "question": "You receive an array named items with duplicate primitive values. Write one concise line that returns a new array with duplicates removed.",
+    "options": null,
+    "correct_answer": "const unique = [...new Set(items)];",
+    "hint": "A Set only stores unique values.",
+    "explanation": "new Set(items) removes duplicate primitive values, and spread converts it back to an array.",
+    "language": "en"
+  },
+  {
+    "id": "en-ts-case-generic",
+    "question_type": "case_study",
+    "topic": "TypeScript",
+    "question": "Create a generic identity function named identity that returns the value it receives without losing its type.",
+    "options": null,
+    "correct_answer": "function identity<T>(value: T): T {\n  return value;\n}",
+    "hint": "Use a generic type parameter and reuse it for the argument and return type.",
+    "explanation": "The generic T captures the input type and preserves it as the return type.",
+    "language": "en"
+  },
+  {
+    "id": "en-sql-case-recent",
+    "question_type": "case_study",
+    "topic": "SQL",
+    "question": "From a users table with columns id, name, and created_at, write a query to get the 5 newest users.",
+    "options": null,
+    "correct_answer": "SELECT id, name, created_at\nFROM users\nORDER BY created_at DESC\nLIMIT 5;",
+    "hint": "Sort newest first, then limit the result.",
+    "explanation": "ORDER BY created_at DESC places newest rows first, and LIMIT 5 keeps only five rows.",
+    "language": "en"
+  },
+  {
+    "id": "en-react-case-controlled",
+    "question_type": "case_study",
+    "topic": "React",
+    "question": "Inside a component with const [name, setName] = useState(''), write an input element controlled by name.",
+    "options": null,
+    "correct_answer": "<input value={name} onChange={(e) => setName(e.target.value)} />",
+    "hint": "Bind value and update state inside onChange.",
+    "explanation": "A controlled input uses React state as its value and updates that state when the user types.",
+    "language": "en"
+  },
+  {
+    "id": "id-js-mc-array-map",
+    "question_type": "multiple_choice",
+    "topic": "JavaScript",
+    "question": "Method array mana yang mengembalikan array baru berisi hasil transformasi setiap item?",
+    "options": ["map", "forEach", "push", "splice"],
+    "correct_answer": "map",
+    "hint": "Cari method yang tidak mengubah array asli.",
+    "explanation": "map mengembalikan array baru dari hasil callback untuk setiap item.",
+    "language": "id"
+  },
+  {
+    "id": "id-js-mc-equality",
+    "question_type": "multiple_choice",
+    "topic": "JavaScript",
+    "question": "Operator mana yang membandingkan nilai dan tipe tanpa coercion?",
+    "options": ["==", "===", "!=", "="],
+    "correct_answer": "===",
+    "hint": "Ini operator strict equality.",
+    "explanation": "=== membandingkan nilai sekaligus tipe, sehingga JavaScript tidak melakukan coercion lebih dulu.",
+    "language": "id"
+  },
+  {
+    "id": "id-ts-mc-union",
+    "question_type": "multiple_choice",
+    "topic": "TypeScript",
+    "question": "Tipe mana yang membuat sebuah nilai bisa menjadi salah satu dari beberapa pilihan?",
+    "options": ["union type", "tuple type", "enum member", "namespace"],
+    "correct_answer": "union type",
+    "hint": "Biasanya memakai simbol | di antara pilihan.",
+    "explanation": "Union type seperti string | number menerima nilai yang cocok dengan salah satu anggotanya.",
+    "language": "id"
+  },
+  {
+    "id": "id-sql-mc-having",
+    "question_type": "multiple_choice",
+    "topic": "SQL",
+    "question": "Clause mana yang memfilter hasil setelah GROUP BY?",
+    "options": ["WHERE", "HAVING", "ORDER BY", "LIMIT"],
+    "correct_answer": "HAVING",
+    "hint": "WHERE bekerja sebelum grouping.",
+    "explanation": "HAVING dievaluasi setelah grouping, sehingga bisa memfilter hasil agregasi.",
+    "language": "id"
+  },
+  {
+    "id": "id-react-mc-key",
+    "question_type": "multiple_choice",
+    "topic": "React",
+    "question": "Kenapa item list sebaiknya punya key prop yang stabil?",
+    "options": [
+      "Untuk membantu React mencocokkan item antar render",
+      "Untuk membuat selector CSS lebih pendek",
+      "Untuk memaksa semua item render ulang",
+      "Untuk menyimpan data ke localStorage"
+    ],
+    "correct_answer": "Untuk membantu React mencocokkan item antar render",
+    "hint": "Ini membantu proses reconciliation.",
+    "explanation": "Key yang stabil membantu React mempertahankan identitas item saat list berubah.",
+    "language": "id"
+  },
+  {
+    "id": "id-js-fill-filter",
+    "question_type": "fill_in_blank",
+    "topic": "JavaScript",
+    "question": "Gunakan array._____ untuk menyimpan hanya item yang lolos kondisi.",
+    "options": null,
+    "correct_answer": "filter",
+    "hint": "Callback mengembalikan true untuk item yang ingin dipertahankan.",
+    "explanation": "filter membuat array baru berisi item yang hasil callback-nya truthy.",
+    "language": "id"
+  },
+  {
+    "id": "id-ts-fill-optional",
+    "question_type": "fill_in_blank",
+    "topic": "TypeScript",
+    "question": "Tambahkan _____ setelah nama properti agar properti itu optional.",
+    "options": null,
+    "correct_answer": "?",
+    "hint": "Jawabannya satu tanda baca.",
+    "explanation": "Di TypeScript, name?: string menandai properti name sebagai optional.",
+    "language": "id"
+  },
+  {
+    "id": "id-sql-fill-count",
+    "question_type": "fill_in_blank",
+    "topic": "SQL",
+    "question": "Gunakan SELECT _____(*) untuk menghitung jumlah baris di tabel.",
+    "options": null,
+    "correct_answer": "COUNT",
+    "hint": "Ini fungsi agregasi.",
+    "explanation": "COUNT(*) mengembalikan jumlah baris yang dihasilkan query.",
+    "language": "id"
+  },
+  {
+    "id": "id-react-fill-state",
+    "question_type": "fill_in_blank",
+    "topic": "React",
+    "question": "Hook React untuk state komponen adalah _____.",
+    "options": null,
+    "correct_answer": "useState",
+    "hint": "Hook ini mengembalikan value dan setter.",
+    "explanation": "useState menyimpan state lokal komponen dan mengembalikan [value, setValue].",
+    "language": "id"
+  },
+  {
+    "id": "id-js-case-dedupe",
+    "question_type": "case_study",
+    "topic": "JavaScript",
+    "question": "Kamu menerima array bernama items yang berisi nilai primitive duplikat. Tulis satu baris ringkas untuk membuat array baru tanpa duplikat.",
+    "options": null,
+    "correct_answer": "const unique = [...new Set(items)];",
+    "hint": "Set hanya menyimpan nilai unik.",
+    "explanation": "new Set(items) menghapus duplikat primitive, lalu spread mengubahnya kembali menjadi array.",
+    "language": "id"
+  },
+  {
+    "id": "id-ts-case-generic",
+    "question_type": "case_study",
+    "topic": "TypeScript",
+    "question": "Buat generic function bernama identity yang mengembalikan value yang diterima tanpa kehilangan tipenya.",
+    "options": null,
+    "correct_answer": "function identity<T>(value: T): T {\n  return value;\n}",
+    "hint": "Pakai generic type parameter yang sama untuk argument dan return type.",
+    "explanation": "Generic T menangkap tipe input dan mempertahankannya sebagai tipe return.",
+    "language": "id"
+  },
+  {
+    "id": "id-sql-case-recent",
+    "question_type": "case_study",
+    "topic": "SQL",
+    "question": "Dari tabel users dengan kolom id, name, dan created_at, tulis query untuk mengambil 5 user terbaru.",
+    "options": null,
+    "correct_answer": "SELECT id, name, created_at\nFROM users\nORDER BY created_at DESC\nLIMIT 5;",
+    "hint": "Urutkan dari yang terbaru, lalu batasi hasilnya.",
+    "explanation": "ORDER BY created_at DESC menaruh row terbaru di atas, dan LIMIT 5 mengambil lima row saja.",
+    "language": "id"
+  },
+  {
+    "id": "id-react-case-controlled",
+    "question_type": "case_study",
+    "topic": "React",
+    "question": "Di dalam komponen dengan const [name, setName] = useState(''), tulis input yang dikontrol oleh state name.",
+    "options": null,
+    "correct_answer": "<input value={name} onChange={(e) => setName(e.target.value)} />",
+    "hint": "Bind value dan update state di onChange.",
+    "explanation": "Controlled input memakai state React sebagai value dan memperbarui state saat user mengetik.",
+    "language": "id"
+  }
+]
